@@ -21,7 +21,7 @@ export const workDisplays = [
     {
         heading: "Recent Project",
         title: "Dungeon Delvers Inc.",
-        description: "A worldbuilding and campaign management tool for TTRPG’s. Created with Next.js, using Payload CMS for content management.",
+        description: "A worldbuilding and campaign management tool for TTRPGs. Created with Next.js, using Payload CMS for content management.",
         image: {
             src: "/castle.webp",
             alt: "Castle Icon",
@@ -54,7 +54,7 @@ export const workDisplays = [
         heading: "Latest Experiment",
         title: "Campfire Scene",
         description:
-            "Stylized 3D environment inspired by early web games. Built using a combination of Blender, React Three Fiber, and custom GLSL shaders.",
+            "Stylised 3D environment inspired by early web games. Built using a combination of Blender, React Three Fiber, and custom GLSL shaders.",
         image: {
             src: "/campfire.webp",
             alt: "Campfire Icon",
