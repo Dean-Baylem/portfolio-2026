@@ -9,7 +9,7 @@ import WorkDisplay from "../components/work/WorkDisplay.astro";
 import { workDisplays } from "../utils/projectContent";
 ---
 
-<Layout>
+<Layout title="Projects & Experiments | Dean Baylem">
     <Hero>
         <HeroTitle
             slot="heading"
@@ -33,19 +33,17 @@ import { workDisplays } from "../utils/projectContent";
             class="flex flex-col"
             id="workList"
         >
-            {
-                workDisplays.map((display) => (
-                    <WorkDisplay
-                        heading={display.heading}
-                        title={display.title}
-                        description={display.description}
-                        image={display.image}
-                        skills={display.skills}
-                        links={display.links}
-                        customClass={"py-10 not-last:border-b not-last:border-b-accent"}
-                    />
-                ))
-            }
+            {workDisplays.map((display) => (
+                <WorkDisplay
+                    heading={display.heading}
+                    title={display.title}
+                    description={display.description}
+                    image={display.image}
+                    skills={display.skills}
+                    links={display.links}
+                    customClass={"py-10 not-last:border-b not-last:border-b-accent"}
+                />
+            ))}
         </ul>
     </section>
 </Layout>

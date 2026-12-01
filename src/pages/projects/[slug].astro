@@ -30,7 +30,10 @@ const formattedDate = date.toLocaleDateString("en-US", {
 });
 ---
 
-<Layout>
+<Layout
+    title={`${project.data.title} | Dean Baylem`}
+    description={project.data.lead}
+>
     <Hero>
         <HeroTitle
             slot="heading"

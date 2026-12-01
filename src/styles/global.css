@@ -24,3 +24,41 @@ img {
     height: auto;
     display: block;
 }
+
+@view-transition {
+    navigation: auto;
+}
+
+header {
+    view-transition-name: site-header;
+}
+
+footer {
+    view-transition-name: site-footer;
+}
+
+main {
+    view-transition-name: site-main;
+}
+
+::view-transition-old(site-main) {
+    animation: 150ms ease-out both fade-out;
+}
+
+::view-transition-new(site-main) {
+    animation: 250ms ease-in both fade-in;
+}
+
+@keyframes fade-out {
+    to { opacity: 0; }
+}
+
+@keyframes fade-in {
+    from { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    @view-transition {
+        navigation: none;
+    }
+}

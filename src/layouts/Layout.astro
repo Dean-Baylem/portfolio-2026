@@ -5,6 +5,16 @@ import "../styles/global.css";
 /* Component Imports */
 import Header from "../components/navigation/Header.astro";
 import Footer from "../components/navigation/Footer.astro";
+
+interface Props {
+    title?: string;
+    description?: string;
+}
+
+const {
+    title = "Dean Baylem | WordPress & Next.js Developer",
+    description = "Front-end developer specialising in custom WordPress themes and plugins and headless WordPress with Next.js. Based in Japan, open to remote work.",
+} = Astro.props;
 ---
 
 <!doctype html>
@@ -28,7 +38,8 @@ import Footer from "../components/navigation/Footer.astro";
             name="generator"
             content={Astro.generator}
         />
-        <title>Dean Baylem | Portfolio Journal</title>
+        <title>{title}</title>
+        <meta name="description" content={description} />
         <link
             rel="preconnect"
             href="https://fonts.googleapis.com"

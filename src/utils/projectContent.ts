@@ -33,7 +33,7 @@ export const workDisplays = [
             {
                 text: "Live Site",
                 href: "https://dungeon-delvers-inc-payload.vercel.app/",
-                target: "_self",
+                target: "_blank",
                 type: "primary",
             },
             {
@@ -66,7 +66,7 @@ export const workDisplays = [
             {
                 text: "Live Site",
                 href: "https://druid-camp.netlify.app/",
-                target: "_self",
+                target: "_blank",
                 type: "primary",
             },
             // {
